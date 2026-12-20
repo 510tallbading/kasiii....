@@ -1,0 +1,166 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Great+Vibes&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #f5dce1;
+  background-image: radial-gradient(#ffffff55 1px, transparent 1px);
+  background-size: 18px 18px;
+  font-family: 'Cormorant Garamond', serif;
+  color: #79535b;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 35px 20px;
+}
+
+.container {
+  text-align: center;
+  max-width: 520px;
+  width: 100%;
+}
+
+/* ENVELOPE */
+
+.envelope {
+  position: relative;
+  width: 260px;
+  height: 170px;
+  margin: 50px auto 25px;
+  cursor: pointer;
+  perspective: 1000px;
+  filter: drop-shadow(0 10px 15px #9b687344);
+}
+
+.envelope-back {
+  position: absolute;
+  inset: 0;
+  background: #d995a5;
+  border-radius: 4px;
+  z-index: 1;
+}
+
+.envelope-front {
+  position: absolute;
+  inset: 0;
+  background: #d995a5;
+  clip-path: polygon(
+    0 15%,
+    50% 70%,
+    100% 15%,
+    100% 100%,
+    0 100%
+  );
+  z-index: 3;
+}
+
+.envelope-flap {
+  position: absolute;
+  inset: 0;
+  background: #c77f91;
+  clip-path: polygon(0 0, 100% 0, 50% 60%);
+  transform-origin: top;
+  transition: transform 0.8s;
+  z-index: 4;
+}
+
+.envelope-text {
+  position: absolute;
+  top: 105px;
+  left: 0;
+  width: 100%;
+  text-align: center;
+  font-family: 'Great Vibes', cursive;
+  font-size: 34px;
+  color: #fff8f0;
+  z-index: 5;
+}
+
+.envelope.open .envelope-flap {
+  transform: rotateX(180deg);
+}
+
+/* HINT */
+
+.hint {
+  font-size: 17px;
+  font-style: italic;
+  color: #a77b80;
+}
+
+/* LETTER */
+
+.letter {
+  display: none;
+  background: #fff8f0;
+  padding: 30px 25px;
+  margin: 35px auto;
+  border: 2px solid #e8bdc5;
+  outline: 1px solid #e8bdc5;
+  outline-offset: 5px;
+  box-shadow: 0 10px 30px #9b687322;
+  text-align: left;
+  line-height: 1.9;
+  font-size: 17px;
+  animation: appear 1s ease;
+  position: relative;
+}
+
+/* LILIES */
+
+.flower-decoration {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 18px;
+}
+
+.flower-decoration svg {
+  max-width: 100%;
+  height: auto;
+}
+
+/* LETTER TEXT */
+
+.letter p {
+  white-space: pre-line;
+}
+
+/* KITTEN */
+
+.cat-decoration {
+  text-align: center;
+  margin: 20px auto 5px;
+}
+
+/* ANIMATION */
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 400px) {
+  .letter {
+    padding: 22px 17px;
+    font-size: 16px;
+  }
+
+  .flower-decoration svg {
+    width: 230px;
+  }
+}

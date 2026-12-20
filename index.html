@@ -1,0 +1,209 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Letter For You ♡</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+<main class="container">
+
+  <div class="envelope" id="envelope" onclick="openLetter()">
+    <div class="envelope-back"></div>
+    <div class="envelope-front"></div>
+    <div class="envelope-flap"></div>
+    <div class="envelope-text">Kasiii...</div>
+  </div>
+
+  <p class="hint" id="hint">Click the envelope to open ♡</p>
+
+  <div class="letter" id="letter">
+
+    <div class="flower-decoration">
+      <svg viewBox="0 0 300 145" width="260" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="petalPink" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#fff0ed"/>
+            <stop offset="45%" stop-color="#efb0bb"/>
+            <stop offset="100%" stop-color="#c96f89"/>
+          </linearGradient>
+          <linearGradient id="petalLight" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#fff5ed"/>
+            <stop offset="55%" stop-color="#f4c1c5"/>
+            <stop offset="100%" stop-color="#d9879c"/>
+          </linearGradient>
+          <linearGradient id="stemGreen" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0%" stop-color="#66846a"/>
+            <stop offset="100%" stop-color="#a5ad79"/>
+          </linearGradient>
+        </defs>
+
+        <g fill="none" stroke="url(#stemGreen)" stroke-width="3" stroke-linecap="round">
+          <path d="M145 112 Q130 75 105 32"/>
+          <path d="M145 112 Q170 68 205 28"/>
+          <path d="M146 112 Q145 75 150 37"/>
+        </g>
+
+        <g fill="#9aaf82" stroke="#718d6b" stroke-width="1">
+          <path d="M137 96 Q95 72 84 88 Q108 107 137 96Z"/>
+          <path d="M157 94 Q190 68 219 77 Q195 102 157 94Z"/>
+          <path d="M147 107 Q169 91 190 102 Q169 118 147 107Z"/>
+        </g>
+
+        <g transform="translate(105 38)">
+          <g fill="url(#petalPink)" stroke="#c77a91" stroke-width="1.1">
+            <path d="M0 5 Q-30 -3 -28 -36 Q-26 -54 -8 -69 Q4 -44 0 5Z"/>
+            <path d="M0 5 Q-47 -12 -55 -43 Q-60 -64 -42 -70 Q-18 -48 0 5Z"/>
+            <path d="M0 5 Q-10 -38 5 -63 Q17 -80 27 -64 Q23 -31 0 5Z"/>
+            <path d="M0 5 Q25 -40 52 -49 Q69 -53 69 -33 Q45 -9 0 5Z"/>
+            <path d="M0 5 Q34 -13 50 7 Q57 24 40 30 Q17 25 0 5Z"/>
+            <path d="M0 5 Q-35 25 -45 8 Q-49 -8 -31 -19 Q-12 -8 0 5Z"/>
+          </g>
+          <g fill="none" stroke="#f8d9d8" stroke-width="1">
+            <path d="M0 5 Q-18 -25 -8 -60"/>
+            <path d="M0 5 Q-33 -22 -48 -54"/>
+            <path d="M0 5 Q-1 -30 16 -65"/>
+            <path d="M0 5 Q27 -20 58 -42"/>
+            <path d="M0 5 Q25 0 45 20"/>
+          </g>
+          <g fill="#a95070">
+            <circle cx="-20" cy="-20" r="1.5"/>
+            <circle cx="-12" cy="-30" r="1.5"/>
+            <circle cx="15" cy="-25" r="1.5"/>
+            <circle cx="27" cy="-18" r="1.5"/>
+            <circle cx="-5" cy="-42" r="1.5"/>
+          </g>
+          <g stroke="#d4a04d" stroke-width="1.8" stroke-linecap="round">
+            <path d="M0 5 L-10 -19 M0 5 L2 -24 M0 5 L14 -16"/>
+          </g>
+          <g fill="#9c6945">
+            <ellipse cx="-10" cy="-19" rx="3" ry="1.8"/>
+            <ellipse cx="2" cy="-24" rx="3" ry="1.8"/>
+            <ellipse cx="14" cy="-16" rx="3" ry="1.8"/>
+          </g>
+        </g>
+
+        <g transform="translate(151 38) scale(.9)">
+          <g fill="url(#petalLight)" stroke="#c77a91" stroke-width="1.1">
+            <path d="M0 5 Q-30 -3 -28 -36 Q-26 -54 -8 -69 Q4 -44 0 5Z"/>
+            <path d="M0 5 Q-47 -12 -55 -43 Q-60 -64 -42 -70 Q-18 -48 0 5Z"/>
+            <path d="M0 5 Q-10 -38 5 -63 Q17 -80 27 -64 Q23 -31 0 5Z"/>
+            <path d="M0 5 Q25 -40 52 -49 Q69 -53 69 -33 Q45 -9 0 5Z"/>
+            <path d="M0 5 Q34 -13 50 7 Q57 24 40 30 Q17 25 0 5Z"/>
+            <path d="M0 5 Q-35 25 -45 8 Q-49 -8 -31 -19 Q-12 -8 0 5Z"/>
+          </g>
+          <g fill="none" stroke="#f8d9d8" stroke-width="1">
+            <path d="M0 5 Q-18 -25 -8 -60"/>
+            <path d="M0 5 Q-33 -22 -48 -54"/>
+            <path d="M0 5 Q-1 -30 16 -65"/>
+            <path d="M0 5 Q27 -20 58 -42"/>
+            <path d="M0 5 Q25 0 45 20"/>
+          </g>
+          <g fill="#a95070">
+            <circle cx="-20" cy="-20" r="1.5"/>
+            <circle cx="-12" cy="-30" r="1.5"/>
+            <circle cx="15" cy="-25" r="1.5"/>
+            <circle cx="27" cy="-18" r="1.5"/>
+            <circle cx="-5" cy="-42" r="1.5"/>
+          </g>
+          <g stroke="#d4a04d" stroke-width="1.8" stroke-linecap="round">
+            <path d="M0 5 L-10 -19 M0 5 L2 -24 M0 5 L14 -16"/>
+          </g>
+          <g fill="#9c6945">
+            <ellipse cx="-10" cy="-19" rx="3" ry="1.8"/>
+            <ellipse cx="2" cy="-24" rx="3" ry="1.8"/>
+            <ellipse cx="14" cy="-16" rx="3" ry="1.8"/>
+          </g>
+        </g>
+
+        <g transform="translate(207 38) scale(.72)">
+          <g fill="url(#petalPink)" stroke="#c77a91" stroke-width="1.1">
+            <path d="M0 5 Q-30 -3 -28 -36 Q-26 -54 -8 -69 Q4 -44 0 5Z"/>
+            <path d="M0 5 Q-47 -12 -55 -43 Q-60 -64 -42 -70 Q-18 -48 0 5Z"/>
+            <path d="M0 5 Q-10 -38 5 -63 Q17 -80 27 -64 Q23 -31 0 5Z"/>
+            <path d="M0 5 Q25 -40 52 -49 Q69 -53 69 -33 Q45 -9 0 5Z"/>
+            <path d="M0 5 Q34 -13 50 7 Q57 24 40 30 Q17 25 0 5Z"/>
+            <path d="M0 5 Q-35 25 -45 8 Q-49 -8 -31 -19 Q-12 -8 0 5Z"/>
+          </g>
+          <g fill="none" stroke="#f8d9d8" stroke-width="1">
+            <path d="M0 5 Q-18 -25 -8 -60"/>
+            <path d="M0 5 Q-33 -22 -48 -54"/>
+            <path d="M0 5 Q-1 -30 16 -65"/>
+            <path d="M0 5 Q27 -20 58 -42"/>
+          </g>
+          <g stroke="#d4a04d" stroke-width="1.8" stroke-linecap="round">
+            <path d="M0 5 L-10 -19 M0 5 L2 -24 M0 5 L14 -16"/>
+          </g>
+          <g fill="#9c6945">
+            <ellipse cx="-10" cy="-19" rx="3" ry="1.8"/>
+            <ellipse cx="2" cy="-24" rx="3" ry="1.8"/>
+            <ellipse cx="14" cy="-16" rx="3" ry="1.8"/>
+          </g>
+        </g>
+      </svg>
+    </div>
+
+    <p>Kasiii, there's something I've been wanting to tell you. It's been on my mind for a while now. I was actually supposed to tell you this after the last mass natin, but since makulit kaaa wkwkwk, I guess this is the perfect chance to finally tell you.
+
+I like you. And to be honest, I don't exactly know when or how it happened. It just did. Being around you just gives me this feeling of comfort and happiness that is hard to explain.
+
+I love your smile, your eyes, and all the little things that make you who you are. So, can I have the chance to get to know you more, to spend more time with you, and to discover every little detail about you that I haven't gotten to know yet.
+
+I'm not expecting anything po from you, and I completely understand if you don't feel the same way. I just wanted to be honest about my feelings and let you know how much I appreciate having you around with me 😺</p>
+
+    <div class="cat-decoration">
+      <svg viewBox="0 0 180 165" width="145">
+        <path d="M119 124 Q158 135 151 105 Q148 91 137 98"
+          fill="none" stroke="#b99a88" stroke-width="13"
+          stroke-linecap="round"/>
+
+        <ellipse cx="90" cy="120" rx="48" ry="35"
+          fill="#f2e3d5" stroke="#b99a88" stroke-width="2"/>
+
+        <ellipse cx="65" cy="145" rx="17" ry="10" fill="#fff1e4"/>
+        <ellipse cx="110" cy="145" rx="17" ry="10" fill="#fff1e4"/>
+
+        <path d="M43 55 L39 12 Q38 4 47 11 L76 37 Z"
+          fill="#f2e3d5" stroke="#b99a88" stroke-width="2.5"/>
+
+        <path d="M104 37 L133 11 Q142 4 141 14 L137 55 Z"
+          fill="#f2e3d5" stroke="#b99a88" stroke-width="2.5"/>
+
+        <path d="M47 39 L46 22 L64 39 Z" fill="#e8a8ad"/>
+        <path d="M115 39 L134 22 L132 39 Z" fill="#e8a8ad"/>
+
+        <circle cx="90" cy="68" r="52"
+          fill="#fff1e4" stroke="#b99a88" stroke-width="2.5"/>
+
+        <ellipse cx="70" cy="68" rx="4" ry="6" fill="#51413c"/>
+        <ellipse cx="110" cy="68" rx="4" ry="6" fill="#51413c"/>
+
+        <circle cx="71" cy="66" r="1.5" fill="white"/>
+        <circle cx="111" cy="66" r="1.5" fill="white"/>
+
+        <ellipse cx="56" cy="84" rx="9" ry="5" fill="#efb4b8"/>
+        <ellipse cx="124" cy="84" rx="9" ry="5" fill="#efb4b8"/>
+
+        <path d="M85 80 Q90 76 95 80 Q90 87 85 80"
+          fill="#d98c9c"/>
+
+        <path d="M90 86 Q84 94 78 89 M90 86 Q96 94 102 89"
+          fill="none" stroke="#80645d" stroke-width="2"
+          stroke-linecap="round"/>
+
+        <g stroke="#b99a88" stroke-width="1.5" stroke-linecap="round">
+          <path d="M48 82 L19 76 M48 90 L20 94"/>
+          <path d="M132 82 L161 76 M132 90 L160 94"/>
+        </g>
+      </svg>
+    </div>
+
+  </div>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>
